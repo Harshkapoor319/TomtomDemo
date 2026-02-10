@@ -19,7 +19,7 @@ class MapRepositoryImpl @Inject constructor(
             lat,
             lon,
             categories = "7315,7321",
-            apiKey = "yOova41MHVUxvZqHopKxTgdaOKn72q7B"
+            apiKey = "Your_API_KEY"
         )
 
         return response.results.map {
@@ -40,7 +40,7 @@ class MapRepositoryImpl @Inject constructor(
             "${start.latitude},${start.longitude}",
             "${end.latitude},${end.longitude}",
             "pedestrian",
-            "yOova41MHVUxvZqHopKxTgdaOKn72q7B"
+            "Your_API_KEY"
         )
 
         val route = response.routes.first()
